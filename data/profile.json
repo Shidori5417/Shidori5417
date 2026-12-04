@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T20:56:22Z",
+  "generatedAt": "2026-12-04T04:10:33Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -13,15 +13,6 @@
       }
     },
     {
-      "repo": "arctop",
-      "url": "https://github.com/Shidori5417/arctop",
-      "kind": "work",
-      "text": {
-        "en": "TUI v2 is done; preparing the first release (v0.1).",
-        "tr": "TUI v2 tamamlandı; ilk sürüm (v0.1) hazırlanıyor."
-      }
-    },
-    {
       "repo": "mcstat",
       "url": "https://github.com/Shidori5417/mcstat",
       "kind": "work",
@@ -31,14 +22,12 @@
       }
     },
     {
-      "repo": "proxyforge",
-      "url": "https://github.com/Shidori5417/proxyforge",
-      "kind": "release",
-      "tag": "v0.3.0",
-      "date": "2026-11-20",
+      "repo": "vuln-stack",
+      "url": "https://github.com/Shidori5417/vuln-stack",
+      "kind": "work",
       "text": {
-        "en": "proxyforge v0.3.0 is out",
-        "tr": "proxyforge v0.3.0 yayınlandı"
+        "en": "Live on Vercel; the CLI and web app cover 11 ecosystems.",
+        "tr": "Vercel'de yayında; CLI ve web uygulaması 11 ekosistemi kapsıyor."
       }
     }
   ],
@@ -59,7 +48,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:10:10Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 2,
       "latestRelease": null
     },
     "Bandwidth-Prioritizer": {
@@ -266,7 +255,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:10:25Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 1,
       "latestRelease": {
         "tag": "v0.3.0",
         "publishedAt": "2026-11-20T00:33:59Z",
@@ -300,9 +289,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-11-28T17:33:01Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-03T20:37:47Z",
+      "lastWorkAt": "2026-12-03T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "win-opt-suite": {
@@ -328,10 +317,10 @@
   },
   "pinned": [
     "micforge",
-    "arctop",
     "proxyforge",
     "nobetci",
     "pakiz",
-    "DomainSniper"
+    "DomainSniper",
+    "vuln-stack"
   ]
 }
