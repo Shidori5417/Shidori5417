@@ -102,11 +102,13 @@ class Scoring(unittest.TestCase):
 
 
 class NowList(unittest.TestCase):
-    def test_top_three_work_by_score(self):
+    def test_top_five_work_by_score(self):
         repos = {n: entry(activityScore=s, description=n) for n, s in
-                 (("a", 1.0), ("b", 5.0), ("c", 3.0), ("d", 2.0), ("e", 0.3))}
+                 (("a", 1.0), ("b", 5.0), ("c", 3.0), ("d", 2.0), ("e", 0.3),
+                  ("f", 4.0), ("g", 1.5), ("h", 2.5))}
         items = bp.build_now(repos, NOW)
-        self.assertEqual([i["repo"] for i in items], ["b", "c", "d"])
+        self.assertEqual(bp.MAX_WORK, 5)
+        self.assertEqual([i["repo"] for i in items], ["b", "f", "c", "h", "d"])
         self.assertTrue(all(i["kind"] == "work" for i in items))
 
     def test_repo_without_focus_is_skipped_not_leaked(self):
@@ -119,11 +121,11 @@ class NowList(unittest.TestCase):
         self.assertNotIn("Raw English", json.dumps(items, ensure_ascii=False))
 
     def test_skipped_focusless_repo_does_not_use_up_work_slot(self):
-        repos = {f"w{i}": entry(activityScore=5 - i) for i in range(3)}
+        repos = {f"w{i}": entry(activityScore=5 - i) for i in range(bp.MAX_WORK)}
         repos["nofocus"] = entry(activityScore=9, focus=None)
-        repos["w3"] = entry(activityScore=0.4)
+        repos["low"] = entry(activityScore=0.4)
         items = bp.build_now(repos, NOW)
-        self.assertEqual([i["repo"] for i in items], ["w0", "w1", "w2"])
+        self.assertEqual([i["repo"] for i in items], [f"w{i}" for i in range(bp.MAX_WORK)])
 
     def test_archived_skipped(self):
         repos = {"a": entry(activityScore=9, archived=True), "b": entry(activityScore=9, status="archived")}
@@ -149,14 +151,15 @@ class NowList(unittest.TestCase):
         rel = {"tag": "v1", "publishedAt": "2026-10-01T08:00:00Z", "url": "u"}
         self.assertEqual(bp.build_now({"a": entry(latestRelease=rel)}, NOW), [])
 
-    def test_max_four_total(self):
-        repos = {f"w{i}": entry(activityScore=5 - i) for i in range(4)}
+    def test_max_six_total(self):
+        repos = {f"w{i}": entry(activityScore=9 - i) for i in range(bp.MAX_WORK + 1)}
         for i in range(3):
             repos[f"r{i}"] = entry(latestRelease={"tag": "v1", "publishedAt": f"2026-11-2{i}T00:00:00Z", "url": "u"})
         items = bp.build_now(repos, NOW)
-        self.assertEqual(len(items), 4)
-        self.assertEqual([i["kind"] for i in items], ["work", "work", "work", "release"])
-        self.assertEqual(items[3]["repo"], "r2")  # en yeni release
+        self.assertEqual(bp.MAX_NOW, 6)
+        self.assertEqual(len(items), bp.MAX_NOW)
+        self.assertEqual([i["kind"] for i in items], ["work"] * bp.MAX_WORK + ["release"])
+        self.assertEqual(items[-1]["repo"], "r2")  # en yeni release
 
     def test_empty_fallback_render(self):
         self.assertEqual(bp.render_now([]), "- " + bp.QUIET_EN)

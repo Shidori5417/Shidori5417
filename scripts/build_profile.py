@@ -47,8 +47,8 @@ MIN_SCORE = 0.3
 # profile.json'a yazılan activityScore bu değerle sınırlanıp tam sayıya yuvarlanır (0, 1, 2, 3+);
 # ince değişimler dosyayı (ve dolayısıyla commit/deploy'u) her gün değiştirmesin.
 SCORE_BUCKET_MAX = 3
-MAX_WORK = 3
-MAX_NOW = 4
+MAX_WORK = 5
+MAX_NOW = 6
 RELEASE_DAYS = 14
 STATUSES = ("active", "prototype", "released", "maintenance", "paused", "archived")
 # Featured künyesinde gösterilen insan-okunur durum etiketleri.

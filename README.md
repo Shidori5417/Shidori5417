@@ -65,6 +65,8 @@
 - [win-opt-suite](https://github.com/Shidori5417/win-opt-suite): v0.1.0 is out: native Windows 11 optimisation with atomic rollback (Rust + Tauri v2).
 - [gozcu](https://github.com/Shidori5417/gozcu): New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.
 - [mcstat](https://github.com/Shidori5417/mcstat): Live Minecraft Java server monitor: parallel pings, SRV lookup, a ratatui dashboard and a --once mode for scripts.
+- [trafikci](https://github.com/Shidori5417/trafikci): New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.
+- [arclm](https://github.com/Shidori5417/arclm): New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).
 - [arctop](https://github.com/Shidori5417/arctop) v0.1.0 is out
 <!-- NOW:END -->
 

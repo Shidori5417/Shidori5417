@@ -84,8 +84,8 @@ note:                 # isteğe bağlı
 
 - Son 14 günün commit'leri puanlanır: `puan = Σ ağırlık · exp(-yaş_gün / 7)`. Merge, bot, `docs/ci/chore/style/build/deps:` önekli ve badge/README commit'leri sayılmaz; `fix` yarım, diğerleri tam puan.
 - `profile.json` içindeki `activityScore` zamanla azalmayan, tam sayıya yuvarlanmış ve `0..3` ile sınırlı bir kovadır (`3` = 3+); `lastWorkAt` gün hassasiyetindedir (`…T00:00:00Z`). Böylece dosya her gün değişip gereksiz commit/deploy olmaz; zamanla azalan ince puan yalnızca sıralamada kullanılır ve dosyaya yazılmaz.
-- Puanı 0.3'ün üstündeki en iyi 3 repo "work" maddesi olur. Metin her zaman reponun `status.yml` içindeki iki dilli `focus` alanından gelir; `focus`'u olmayan repo (Türkçe sayfaya ham İngilizce GitHub açıklaması sızmasın diye) Now'a alınmaz ve log'a uyarı yazılır — çözüm o repoya `.github/status.yml` eklemektir.
-- Son 14 günde yayınlanan release'ler (aynı repo zaten "work" ise eklenmez) "release" maddesi olur. En fazla 4 madde.
+- Puanı 0.3'ün üstündeki en iyi 5 repo "work" maddesi olur. Metin her zaman reponun `status.yml` içindeki iki dilli `focus` alanından gelir; `focus`'u olmayan repo (Türkçe sayfaya ham İngilizce GitHub açıklaması sızmasın diye) Now'a alınmaz ve log'a uyarı yazılır — çözüm o repoya `.github/status.yml` eklemektir.
+- Son 14 günde yayınlanan release'ler (aynı repo zaten "work" ise eklenmez) "release" maddesi olur. En fazla 6 madde.
 - Hiçbiri yoksa tek satır: "Quiet stretch; see the repos above."
 - `archived` repolar (GitHub ya da `status: archived`) puanlanmaz. Yalnızca public, fork olmayan repolar işlenir; profil reposu ve private repolar çıktıda hiç geçmez.
 - Bir repo için API çağrısı başarısız olursa o repo'nun önceki `profile.json` değerleri korunur.

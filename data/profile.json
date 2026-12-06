@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T12:01:04Z",
+  "generatedAt": "2026-12-06T12:10:03Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -28,6 +28,24 @@
       "text": {
         "en": "Live Minecraft Java server monitor: parallel pings, SRV lookup, a ratatui dashboard and a --once mode for scripts.",
         "tr": "Canlı Minecraft Java sunucu izleyicisi: paralel ping, SRV araması, ratatui paneli ve betikler için --once modu."
+      }
+    },
+    {
+      "repo": "trafikci",
+      "url": "https://github.com/Shidori5417/trafikci",
+      "kind": "work",
+      "text": {
+        "en": "New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.",
+        "tr": "Yeni: eBPF (Aya) tabanlı süreç bazlı ağ izleyici ve TUI; hız sınırlama henüz iskelet."
+      }
+    },
+    {
+      "repo": "arclm",
+      "url": "https://github.com/Shidori5417/arclm",
+      "kind": "work",
+      "text": {
+        "en": "New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).",
+        "tr": "Yeni ve erken sürüm: Intel Arc için llama.cpp yöneticisi TUI (GGUF ayrıştırıcı, VRAM offload tahmini, Hugging Face indirici)."
       }
     },
     {
