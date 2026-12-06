@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T04:10:33Z",
+  "generatedAt": "2026-12-06T11:47:34Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -22,12 +22,12 @@
       }
     },
     {
-      "repo": "vuln-stack",
-      "url": "https://github.com/Shidori5417/vuln-stack",
+      "repo": "arctop",
+      "url": "https://github.com/Shidori5417/arctop",
       "kind": "work",
       "text": {
-        "en": "Live on Vercel; the CLI and web app cover 11 ecosystems.",
-        "tr": "Vercel'de yayında; CLI ve web uygulaması 11 ekosistemi kapsıyor."
+        "en": "TUI v2 is done; preparing the first release (v0.1).",
+        "tr": "TUI v2 tamamlandı; ilk sürüm (v0.1) hazırlanıyor."
       }
     }
   ],
@@ -46,10 +46,14 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-11-28T11:10:10Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 2,
-      "latestRelease": null
+      "pushedAt": "2026-12-06T11:28:08Z",
+      "lastWorkAt": "2026-12-06T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-06T11:29:05Z",
+        "url": "https://github.com/Shidori5417/arctop/releases/tag/v0.1.0"
+      }
     },
     "Bandwidth-Prioritizer": {
       "url": "https://github.com/Shidori5417/Bandwidth-Prioritizer",
@@ -289,7 +293,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-03T20:37:47Z",
+      "pushedAt": "2026-12-05T17:34:35Z",
       "lastWorkAt": "2026-12-03T00:00:00Z",
       "activityScore": 2,
       "latestRelease": null
