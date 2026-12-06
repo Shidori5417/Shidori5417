@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T11:47:34Z",
+  "generatedAt": "2026-12-06T12:01:04Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -10,6 +10,15 @@
       "text": {
         "en": "v0.1.0 is out: native Windows 11 optimisation with atomic rollback (Rust + Tauri v2).",
         "tr": "v0.1.0 yayında: atomik geri alma destekli native Windows 11 optimizasyonu (Rust + Tauri v2)."
+      }
+    },
+    {
+      "repo": "gozcu",
+      "url": "https://github.com/Shidori5417/gozcu",
+      "kind": "work",
+      "text": {
+        "en": "New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.",
+        "tr": "Yeni: alan adı, Minecraft sunucusu, HTTP ve Discord vanity kaynaklarını izleyip Discord/Telegram/ntfy ile bildiren tek daemon."
       }
     },
     {
@@ -24,21 +33,42 @@
     {
       "repo": "arctop",
       "url": "https://github.com/Shidori5417/arctop",
-      "kind": "work",
+      "kind": "release",
+      "tag": "v0.1.0",
+      "date": "2026-12-06",
       "text": {
-        "en": "TUI v2 is done; preparing the first release (v0.1).",
-        "tr": "TUI v2 tamamlandı; ilk sürüm (v0.1) hazırlanıyor."
+        "en": "arctop v0.1.0 is out",
+        "tr": "arctop v0.1.0 yayınlandı"
       }
     }
   ],
   "repos": {
+    "arclm": {
+      "url": "https://github.com/Shidori5417/arclm",
+      "description": "llama.cpp manager TUI for Intel Arc GPUs: GGUF parser, VRAM offload estimates, Hugging Face downloader, llama-server/llama-bench",
+      "status": "prototype",
+      "focus": {
+        "en": "New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).",
+        "tr": "Yeni ve erken sürüm: Intel Arc için llama.cpp yöneticisi TUI (GGUF ayrıştırıcı, VRAM offload tahmini, Hugging Face indirici)."
+      },
+      "note": {
+        "en": "Early release; expect rough edges.",
+        "tr": "Erken sürüm; pürüzler olabilir."
+      },
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-06T11:59:48Z",
+      "lastWorkAt": "2026-12-06T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": null
+    },
     "arctop": {
       "url": "https://github.com/Shidori5417/arctop",
       "description": "Terminal-based live monitor for Intel Arc GPUs (Rust, ratatui)",
-      "status": "active",
+      "status": "released",
       "focus": {
-        "en": "TUI v2 is done; preparing the first release (v0.1).",
-        "tr": "TUI v2 tamamlandı; ilk sürüm (v0.1) hazırlanıyor."
+        "en": "v0.1.0 is out: the first release of the live Intel Arc GPU monitor.",
+        "tr": "v0.1.0 yayında: canlı Intel Arc GPU monitörünün ilk sürümü."
       },
       "note": {
         "en": "Primary target is Arc A750 (i915); xe driver and Battlemage support are secondary targets.",
@@ -46,7 +76,7 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-06T11:28:08Z",
+      "pushedAt": "2026-12-06T12:00:00Z",
       "lastWorkAt": "2026-12-06T00:00:00Z",
       "activityScore": 3,
       "latestRelease": {
@@ -140,6 +170,25 @@
       "pushedAt": "2026-11-28T11:09:46Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
       "activityScore": 2,
+      "latestRelease": null
+    },
+    "gozcu": {
+      "url": "https://github.com/Shidori5417/gozcu",
+      "description": "Unified watcher daemon for domains, Minecraft servers, HTTP endpoints and Discord vanity URLs with Discord/Telegram/ntfy alerts",
+      "status": "active",
+      "focus": {
+        "en": "New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.",
+        "tr": "Yeni: alan adı, Minecraft sunucusu, HTTP ve Discord vanity kaynaklarını izleyip Discord/Telegram/ntfy ile bildiren tek daemon."
+      },
+      "note": {
+        "en": "TikTok and SSH sources are skeletons only.",
+        "tr": "TikTok ve SSH kaynakları yalnızca iskelet."
+      },
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-06T11:59:47Z",
+      "lastWorkAt": "2026-12-06T00:00:00Z",
+      "activityScore": 3,
       "latestRelease": null
     },
     "helios-agent": {
@@ -265,6 +314,25 @@
         "publishedAt": "2026-11-20T00:33:59Z",
         "url": "https://github.com/Shidori5417/proxyforge/releases/tag/v0.3.0"
       }
+    },
+    "trafikci": {
+      "url": "https://github.com/Shidori5417/trafikci",
+      "description": "Per-process network monitor for Linux using eBPF (Aya) with a ratatui TUI; rate limiting is a work in progress",
+      "status": "prototype",
+      "focus": {
+        "en": "New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.",
+        "tr": "Yeni: eBPF (Aya) tabanlı süreç bazlı ağ izleyici ve TUI; hız sınırlama henüz iskelet."
+      },
+      "note": {
+        "en": "Counters and TUI work; traffic shaping (phase 3) is not implemented yet.",
+        "tr": "Sayaçlar ve TUI çalışıyor; trafik şekillendirme (faz 3) henüz yok."
+      },
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-06T11:59:45Z",
+      "lastWorkAt": "2026-12-06T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": null
     },
     "VanityGozcu": {
       "url": "https://github.com/Shidori5417/VanityGozcu",
