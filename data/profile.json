@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T12:10:03Z",
+  "generatedAt": "2026-12-07T13:13:49Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -22,21 +22,21 @@
       }
     },
     {
-      "repo": "mcstat",
-      "url": "https://github.com/Shidori5417/mcstat",
-      "kind": "work",
-      "text": {
-        "en": "Live Minecraft Java server monitor: parallel pings, SRV lookup, a ratatui dashboard and a --once mode for scripts.",
-        "tr": "Canlı Minecraft Java sunucu izleyicisi: paralel ping, SRV araması, ratatui paneli ve betikler için --once modu."
-      }
-    },
-    {
       "repo": "trafikci",
       "url": "https://github.com/Shidori5417/trafikci",
       "kind": "work",
       "text": {
         "en": "New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.",
         "tr": "Yeni: eBPF (Aya) tabanlı süreç bazlı ağ izleyici ve TUI; hız sınırlama henüz iskelet."
+      }
+    },
+    {
+      "repo": "mcstat",
+      "url": "https://github.com/Shidori5417/mcstat",
+      "kind": "work",
+      "text": {
+        "en": "Live Minecraft Java server monitor: parallel pings, SRV lookup, a ratatui dashboard and a --once mode for scripts.",
+        "tr": "Canlı Minecraft Java sunucu izleyicisi: paralel ping, SRV araması, ratatui paneli ve betikler için --once modu."
       }
     },
     {
@@ -172,6 +172,19 @@
       "pushedAt": "2026-11-29T20:43:56Z",
       "lastWorkAt": null,
       "activityScore": 0,
+      "latestRelease": null
+    },
+    "dotfiles": {
+      "url": "https://github.com/Shidori5417/dotfiles",
+      "description": "",
+      "status": null,
+      "focus": null,
+      "note": null,
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-06T12:47:02Z",
+      "lastWorkAt": "2026-12-06T00:00:00Z",
+      "activityScore": 1,
       "latestRelease": null
     },
     "ExifGhost": {
@@ -347,7 +360,7 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-06T11:59:45Z",
+      "pushedAt": "2026-12-06T12:40:54Z",
       "lastWorkAt": "2026-12-06T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null

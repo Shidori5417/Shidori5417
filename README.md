@@ -44,10 +44,11 @@
 ## More
 
 <!-- MORE:START -->
+- [dotfiles](https://github.com/Shidori5417/dotfiles)
+- [trafikci](https://github.com/Shidori5417/trafikci): per-process network monitor for Linux using eBPF (Aya) with a ratatui TUI; rate limiting is a work in progress · prototype
 - [arctop](https://github.com/Shidori5417/arctop): live terminal monitor for Intel Arc GPUs (frequency, power, engine load, per-process GPU/VRAM), no root needed, in Rust
 - [arclm](https://github.com/Shidori5417/arclm): llama.cpp manager TUI for Intel Arc GPUs: GGUF parser, VRAM offload estimates, Hugging Face downloader, llama-server/llama-bench · prototype
 - [gozcu](https://github.com/Shidori5417/gozcu): unified watcher daemon for domains, Minecraft servers, HTTP endpoints and Discord vanity URLs with Discord/Telegram/ntfy alerts
-- [trafikci](https://github.com/Shidori5417/trafikci): per-process network monitor for Linux using eBPF (Aya) with a ratatui TUI; rate limiting is a work in progress · prototype
 - [micctl](https://github.com/Shidori5417/micctl): PipeWire mic DSP and soundboard CLI/TUI, the predecessor of micforge · maintenance
 - [digcord](https://github.com/Shidori5417/digcord): terminal Discord client with a ratatui TUI, in Rust (early stage) · on hold
 - [VanityGozcu](https://github.com/Shidori5417/VanityGozcu): Discord vanity URL monitor with a ratatui TUI and Discord/Telegram notifications, in Rust · maintenance
@@ -64,8 +65,8 @@
 <!-- NOW:START -->
 - [win-opt-suite](https://github.com/Shidori5417/win-opt-suite): v0.1.0 is out: native Windows 11 optimisation with atomic rollback (Rust + Tauri v2).
 - [gozcu](https://github.com/Shidori5417/gozcu): New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.
-- [mcstat](https://github.com/Shidori5417/mcstat): Live Minecraft Java server monitor: parallel pings, SRV lookup, a ratatui dashboard and a --once mode for scripts.
 - [trafikci](https://github.com/Shidori5417/trafikci): New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.
+- [mcstat](https://github.com/Shidori5417/mcstat): Live Minecraft Java server monitor: parallel pings, SRV lookup, a ratatui dashboard and a --once mode for scripts.
 - [arclm](https://github.com/Shidori5417/arclm): New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).
 - [arctop](https://github.com/Shidori5417/arctop) v0.1.0 is out
 <!-- NOW:END -->
