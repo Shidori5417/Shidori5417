@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T13:13:49Z",
+  "generatedAt": "2026-12-08T14:18:55Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -96,7 +96,7 @@
       "archived": false,
       "pushedAt": "2026-12-06T12:00:00Z",
       "lastWorkAt": "2026-12-06T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 2,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-06T11:29:05Z",
@@ -139,7 +139,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:09:54Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 1,
+      "activityScore": 0,
       "latestRelease": null
     },
     "digcord": {
@@ -200,7 +200,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:09:46Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": null
     },
     "gozcu": {
@@ -234,8 +234,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-11-28T11:11:10Z",
-      "lastWorkAt": "2026-11-23T00:00:00Z",
-      "activityScore": 2,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "mcstat": {
@@ -303,7 +303,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:11:25Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 1,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-11-12T13:55:18Z",
@@ -323,7 +323,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:11:17Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": null
     },
     "proxyforge": {
@@ -339,7 +339,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:10:25Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 1,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.3.0",
         "publishedAt": "2026-11-20T00:33:59Z",
@@ -378,7 +378,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:10:40Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": null
     },
     "vuln-stack": {
