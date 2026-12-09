@@ -1,17 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T14:18:55Z",
+  "generatedAt": "2026-12-09T16:32:11Z",
   "owner": "Shidori5417",
   "now": [
-    {
-      "repo": "win-opt-suite",
-      "url": "https://github.com/Shidori5417/win-opt-suite",
-      "kind": "work",
-      "text": {
-        "en": "v0.1.0 is out: native Windows 11 optimisation with atomic rollback (Rust + Tauri v2).",
-        "tr": "v0.1.0 yayında: atomik geri alma destekli native Windows 11 optimizasyonu (Rust + Tauri v2)."
-      }
-    },
     {
       "repo": "gozcu",
       "url": "https://github.com/Shidori5417/gozcu",
@@ -31,15 +22,6 @@
       }
     },
     {
-      "repo": "mcstat",
-      "url": "https://github.com/Shidori5417/mcstat",
-      "kind": "work",
-      "text": {
-        "en": "Live Minecraft Java server monitor: parallel pings, SRV lookup, a ratatui dashboard and a --once mode for scripts.",
-        "tr": "Canlı Minecraft Java sunucu izleyicisi: paralel ping, SRV araması, ratatui paneli ve betikler için --once modu."
-      }
-    },
-    {
       "repo": "arclm",
       "url": "https://github.com/Shidori5417/arclm",
       "kind": "work",
@@ -49,14 +31,21 @@
       }
     },
     {
+      "repo": "win-opt-suite",
+      "url": "https://github.com/Shidori5417/win-opt-suite",
+      "kind": "work",
+      "text": {
+        "en": "v0.1.0 is out: native Windows 11 optimisation with atomic rollback (Rust + Tauri v2).",
+        "tr": "v0.1.0 yayında: atomik geri alma destekli native Windows 11 optimizasyonu (Rust + Tauri v2)."
+      }
+    },
+    {
       "repo": "arctop",
       "url": "https://github.com/Shidori5417/arctop",
-      "kind": "release",
-      "tag": "v0.1.0",
-      "date": "2026-12-06",
+      "kind": "work",
       "text": {
-        "en": "arctop v0.1.0 is out",
-        "tr": "arctop v0.1.0 yayınlandı"
+        "en": "v0.1.0 is out: the first release of the live Intel Arc GPU monitor.",
+        "tr": "v0.1.0 yayında: canlı Intel Arc GPU monitörünün ilk sürümü."
       }
     }
   ],
@@ -119,7 +108,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:10:01Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v1.0.0",
         "publishedAt": "2026-03-18T01:11:43Z",
@@ -153,7 +142,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-11-28T11:10:55Z",
+      "pushedAt": "2026-12-09T13:45:51Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
       "activityScore": 0,
       "latestRelease": null
@@ -169,7 +158,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-11-29T20:43:56Z",
+      "pushedAt": "2026-12-09T13:45:41Z",
       "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": null
@@ -182,7 +171,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-06T12:47:02Z",
+      "pushedAt": "2026-12-09T13:44:34Z",
       "lastWorkAt": "2026-12-06T00:00:00Z",
       "activityScore": 1,
       "latestRelease": null
@@ -198,7 +187,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-11-28T11:09:46Z",
+      "pushedAt": "2026-12-09T13:44:15Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
       "activityScore": 0,
       "latestRelease": null
@@ -250,8 +239,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-11-28T11:09:30Z",
-      "lastWorkAt": "2026-11-25T00:00:00Z",
-      "activityScore": 3,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "micctl": {
@@ -267,7 +256,7 @@
       "archived": false,
       "pushedAt": "2026-11-28T11:11:40Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": null
     },
     "micforge": {
@@ -301,7 +290,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-11-28T11:11:25Z",
+      "pushedAt": "2026-12-09T13:45:57Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
       "activityScore": 0,
       "latestRelease": {
@@ -376,7 +365,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-11-28T11:10:40Z",
+      "pushedAt": "2026-12-09T14:16:46Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
       "activityScore": 0,
       "latestRelease": null
@@ -392,7 +381,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-05T17:34:35Z",
+      "pushedAt": "2026-12-09T14:16:52Z",
       "lastWorkAt": "2026-12-03T00:00:00Z",
       "activityScore": 2,
       "latestRelease": null
@@ -408,7 +397,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-11-28T11:09:39Z",
+      "pushedAt": "2026-12-09T14:16:42Z",
       "lastWorkAt": "2026-11-25T00:00:00Z",
       "activityScore": 3,
       "latestRelease": {
