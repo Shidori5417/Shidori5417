@@ -44,18 +44,18 @@
 ## More
 
 <!-- MORE:START -->
-- [dotfiles](https://github.com/Shidori5417/dotfiles)
-- [trafikci](https://github.com/Shidori5417/trafikci): per-process network monitor for Linux using eBPF (Aya) with a ratatui TUI; rate limiting is a work in progress · prototype
-- [arctop](https://github.com/Shidori5417/arctop): live terminal monitor for Intel Arc GPUs (frequency, power, engine load, per-process GPU/VRAM), no root needed, in Rust
-- [arclm](https://github.com/Shidori5417/arclm): llama.cpp manager TUI for Intel Arc GPUs: GGUF parser, VRAM offload estimates, Hugging Face downloader, llama-server/llama-bench · prototype
-- [gozcu](https://github.com/Shidori5417/gozcu): unified watcher daemon for domains, Minecraft servers, HTTP endpoints and Discord vanity URLs with Discord/Telegram/ntfy alerts
+- [win-opt-suite](https://github.com/Shidori5417/win-opt-suite): native, transparent, atomically reversible Windows 11 optimisation suite (Rust + Tauri v2)
 - [VanityGozcu](https://github.com/Shidori5417/VanityGozcu): Discord vanity URL monitor with a ratatui TUI and Discord/Telegram notifications, in Rust · maintenance
-- [digcord](https://github.com/Shidori5417/digcord): terminal Discord client with a ratatui TUI, in Rust (early stage) · on hold
-- [ExifGhost](https://github.com/Shidori5417/ExifGhost): desktop app that strips metadata from photos, audio and video locally, Python · maintenance
-- [micctl](https://github.com/Shidori5417/micctl): PipeWire mic DSP and soundboard CLI/TUI, the predecessor of micforge · maintenance
+- [gozcu](https://github.com/Shidori5417/gozcu): unified watcher daemon for domains, Minecraft servers, HTTP endpoints and Discord vanity URLs with Discord/Telegram/ntfy alerts
+- [trafikci](https://github.com/Shidori5417/trafikci): per-process network monitor for Linux using eBPF (Aya) with a ratatui TUI; rate limiting is a work in progress · prototype
+- [arclm](https://github.com/Shidori5417/arclm): llama.cpp manager TUI for Intel Arc GPUs: GGUF parser, VRAM offload estimates, Hugging Face downloader, llama-server/llama-bench · prototype
+- [dotfiles](https://github.com/Shidori5417/dotfiles)
+- [arctop](https://github.com/Shidori5417/arctop): live terminal monitor for Intel Arc GPUs (frequency, power, engine load, per-process GPU/VRAM), no root needed, in Rust
 - [Bandwidth-Prioritizer](https://github.com/Shidori5417/Bandwidth-Prioritizer): network traffic shaper that throttles background apps while priority apps like Discord or Zoom run, in Rust · prototype
 - [Context-Switcher](https://github.com/Shidori5417/Context-Switcher): switch work modes with one command (processes, window layout, browser, audio), Python CLI/TUI · maintenance
-- [win-opt-suite](https://github.com/Shidori5417/win-opt-suite): native, transparent, atomically reversible Windows 11 optimisation suite (Rust + Tauri v2)
+- [micctl](https://github.com/Shidori5417/micctl): PipeWire mic DSP and soundboard CLI/TUI, the predecessor of micforge · maintenance
+- [digcord](https://github.com/Shidori5417/digcord): terminal Discord client with a ratatui TUI, in Rust (early stage) · on hold
+- [ExifGhost](https://github.com/Shidori5417/ExifGhost): desktop app that strips metadata from photos, audio and video locally, Python · maintenance
 - [helios-agent](https://github.com/Shidori5417/helios-agent): provider-neutral terminal coding agent in Rust (permission-checked tools, ratatui TUI, MCP/LSP)
 - [mcstat](https://github.com/Shidori5417/mcstat): live terminal monitor for Minecraft Java Edition servers (Rust, ratatui)
 <!-- MORE:END -->
@@ -65,9 +65,10 @@
 <!-- NOW:START -->
 - [gozcu](https://github.com/Shidori5417/gozcu): New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.
 - [trafikci](https://github.com/Shidori5417/trafikci): New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.
+- [vuln-stack](https://github.com/Shidori5417/vuln-stack): Live on Vercel; the CLI and web app cover 11 ecosystems.
 - [arclm](https://github.com/Shidori5417/arclm): New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).
-- [win-opt-suite](https://github.com/Shidori5417/win-opt-suite): v0.1.0 is out: native Windows 11 optimisation with atomic rollback (Rust + Tauri v2).
-- [arctop](https://github.com/Shidori5417/arctop): v0.1.0 is out: the first release of the live Intel Arc GPU monitor.
+- [VanityGozcu](https://github.com/Shidori5417/VanityGozcu): Fixed a Unix socket race and added SQLite event retention.
+- [arctop](https://github.com/Shidori5417/arctop) v0.1.0 is out
 <!-- NOW:END -->
 
 ## Stack
