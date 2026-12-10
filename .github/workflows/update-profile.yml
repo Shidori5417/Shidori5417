@@ -92,7 +92,7 @@ jobs:
 
       # data/profile.json değiştiyse portföy sitesini yeniden dağıt (hook tanımlıysa).
       - name: Portföyü yeniden dağıt
-        if: steps.commit.outputs.profile_changed == 'true'
+        if: steps.commit.outputs.profile_changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
           VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
         run: |
@@ -100,5 +100,5 @@ jobs:
             echo "VERCEL_DEPLOY_HOOK tanımlı değil; atlandı."
             exit 0
           fi
-          curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null
+          curl --retry 3 --retry-delay 2 -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null
           echo "Dağıtım tetiklendi."
