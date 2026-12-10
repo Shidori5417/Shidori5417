@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:02:14Z",
+  "generatedAt": "2026-12-10T20:45:40Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -10,6 +10,15 @@
       "text": {
         "en": "New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.",
         "tr": "Yeni: alan adı, Minecraft sunucusu, HTTP ve Discord vanity kaynaklarını izleyip Discord/Telegram/ntfy ile bildiren tek daemon."
+      }
+    },
+    {
+      "repo": "arclm",
+      "url": "https://github.com/Shidori5417/arclm",
+      "kind": "work",
+      "text": {
+        "en": "New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).",
+        "tr": "Yeni ve erken sürüm: Intel Arc için llama.cpp yöneticisi TUI (GGUF ayrıştırıcı, VRAM offload tahmini, Hugging Face indirici)."
       }
     },
     {
@@ -28,15 +37,6 @@
       "text": {
         "en": "Live on Vercel; the CLI and web app cover 11 ecosystems.",
         "tr": "Vercel'de yayında; CLI ve web uygulaması 11 ekosistemi kapsıyor."
-      }
-    },
-    {
-      "repo": "arclm",
-      "url": "https://github.com/Shidori5417/arclm",
-      "kind": "work",
-      "text": {
-        "en": "New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).",
-        "tr": "Yeni ve erken sürüm: Intel Arc için llama.cpp yöneticisi TUI (GGUF ayrıştırıcı, VRAM offload tahmini, Hugging Face indirici)."
       }
     },
     {
@@ -75,8 +75,8 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:14:27Z",
-      "lastWorkAt": "2026-12-06T00:00:00Z",
+      "pushedAt": "2026-12-10T20:42:23Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null
     },
@@ -117,7 +117,7 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:09:59Z",
+      "pushedAt": "2026-12-10T20:45:03Z",
       "lastWorkAt": "2026-11-28T00:00:00Z",
       "activityScore": 0,
       "latestRelease": {
@@ -137,9 +137,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:09:59Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:31:12Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "digcord": {
@@ -153,9 +153,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-09T13:45:51Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:39:32Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "DomainSniper": {
@@ -169,9 +169,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-09T13:45:41Z",
-      "lastWorkAt": null,
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:31:22Z",
+      "lastWorkAt": "2026-12-09T00:00:00Z",
+      "activityScore": 1,
       "latestRelease": null
     },
     "dotfiles": {
@@ -182,9 +182,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-09T13:44:34Z",
-      "lastWorkAt": "2026-12-06T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-10T20:31:59Z",
+      "lastWorkAt": "2026-12-09T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "ExifGhost": {
@@ -198,9 +198,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-09T13:44:15Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:31:16Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "gozcu": {
@@ -217,8 +217,8 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:15:11Z",
-      "lastWorkAt": "2026-12-06T00:00:00Z",
+      "pushedAt": "2026-12-10T20:42:19Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null
     },
@@ -233,9 +233,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:10:10Z",
-      "lastWorkAt": null,
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:31:30Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 1,
       "latestRelease": null
     },
     "mcstat": {
@@ -249,9 +249,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:10:00Z",
-      "lastWorkAt": null,
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:31:19Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 1,
       "latestRelease": null
     },
     "micctl": {
@@ -265,9 +265,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:09:59Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:31:33Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "micforge": {
@@ -301,9 +301,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-09T13:45:57Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:28:23Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-11-12T13:55:18Z",
@@ -321,9 +321,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:10:00Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:31:26Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "proxyforge": {
@@ -337,9 +337,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:13:38Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:31:37Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": {
         "tag": "v0.3.0",
         "publishedAt": "2026-11-20T00:33:59Z",
@@ -392,7 +392,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T10:48:49Z",
+      "pushedAt": "2026-12-10T20:44:10Z",
       "lastWorkAt": "2026-12-09T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null
