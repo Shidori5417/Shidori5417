@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T20:45:40Z",
+  "generatedAt": "2026-12-11T19:25:42Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -13,21 +13,21 @@
       }
     },
     {
-      "repo": "arclm",
-      "url": "https://github.com/Shidori5417/arclm",
-      "kind": "work",
-      "text": {
-        "en": "New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).",
-        "tr": "Yeni ve erken sürüm: Intel Arc için llama.cpp yöneticisi TUI (GGUF ayrıştırıcı, VRAM offload tahmini, Hugging Face indirici)."
-      }
-    },
-    {
       "repo": "trafikci",
       "url": "https://github.com/Shidori5417/trafikci",
       "kind": "work",
       "text": {
         "en": "New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.",
         "tr": "Yeni: eBPF (Aya) tabanlı süreç bazlı ağ izleyici ve TUI; hız sınırlama henüz iskelet."
+      }
+    },
+    {
+      "repo": "arclm",
+      "url": "https://github.com/Shidori5417/arclm",
+      "kind": "work",
+      "text": {
+        "en": "New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).",
+        "tr": "Yeni ve erken sürüm: Intel Arc için llama.cpp yöneticisi TUI (GGUF ayrıştırıcı, VRAM offload tahmini, Hugging Face indirici)."
       }
     },
     {
@@ -117,9 +117,9 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:45:03Z",
-      "lastWorkAt": "2026-11-28T00:00:00Z",
-      "activityScore": 0,
+      "pushedAt": "2026-12-10T20:49:26Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": {
         "tag": "v1.0.0",
         "publishedAt": "2026-03-18T01:11:43Z",
@@ -153,7 +153,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:39:32Z",
+      "pushedAt": "2026-12-10T20:46:11Z",
       "lastWorkAt": "2026-12-10T00:00:00Z",
       "activityScore": 2,
       "latestRelease": null
@@ -360,8 +360,8 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T07:15:11Z",
-      "lastWorkAt": "2026-12-06T00:00:00Z",
+      "pushedAt": "2026-12-10T20:45:52Z",
+      "lastWorkAt": "2026-12-10T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null
     },
@@ -392,7 +392,7 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:44:10Z",
+      "pushedAt": "2026-12-10T20:48:28Z",
       "lastWorkAt": "2026-12-09T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null

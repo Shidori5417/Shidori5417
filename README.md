@@ -44,9 +44,11 @@
 ## More
 
 <!-- MORE:START -->
+- [Bandwidth-Prioritizer](https://github.com/Shidori5417/Bandwidth-Prioritizer): network traffic shaper that throttles background apps while priority apps like Discord or Zoom run, in Rust · prototype
+- [digcord](https://github.com/Shidori5417/digcord): terminal Discord client with a ratatui TUI, in Rust (early stage) · on hold
+- [trafikci](https://github.com/Shidori5417/trafikci): per-process network monitor for Linux using eBPF (Aya) with a ratatui TUI; rate limiting is a work in progress · prototype
 - [arclm](https://github.com/Shidori5417/arclm): llama.cpp manager TUI for Intel Arc GPUs: GGUF parser, VRAM offload estimates, Hugging Face downloader, llama-server/llama-bench · prototype
 - [gozcu](https://github.com/Shidori5417/gozcu): unified watcher daemon for domains, Minecraft servers, HTTP endpoints and Discord vanity URLs with Discord/Telegram/ntfy alerts
-- [digcord](https://github.com/Shidori5417/digcord): terminal Discord client with a ratatui TUI, in Rust (early stage) · on hold
 - [micctl](https://github.com/Shidori5417/micctl): PipeWire mic DSP and soundboard CLI/TUI, the predecessor of micforge · maintenance
 - [helios-agent](https://github.com/Shidori5417/helios-agent): provider-neutral terminal coding agent in Rust (permission-checked tools, ratatui TUI, MCP/LSP)
 - [mcstat](https://github.com/Shidori5417/mcstat): live terminal monitor for Minecraft Java Edition servers (Rust, ratatui)
@@ -55,17 +57,15 @@
 - [dotfiles](https://github.com/Shidori5417/dotfiles)
 - [win-opt-suite](https://github.com/Shidori5417/win-opt-suite): native, transparent, atomically reversible Windows 11 optimisation suite (Rust + Tauri v2)
 - [VanityGozcu](https://github.com/Shidori5417/VanityGozcu): Discord vanity URL monitor with a ratatui TUI and Discord/Telegram notifications, in Rust · maintenance
-- [trafikci](https://github.com/Shidori5417/trafikci): per-process network monitor for Linux using eBPF (Aya) with a ratatui TUI; rate limiting is a work in progress · prototype
 - [arctop](https://github.com/Shidori5417/arctop): live terminal monitor for Intel Arc GPUs (frequency, power, engine load, per-process GPU/VRAM), no root needed, in Rust
-- [Bandwidth-Prioritizer](https://github.com/Shidori5417/Bandwidth-Prioritizer): network traffic shaper that throttles background apps while priority apps like Discord or Zoom run, in Rust · prototype
 <!-- MORE:END -->
 
 ## Now
 
 <!-- NOW:START -->
 - [gozcu](https://github.com/Shidori5417/gozcu): New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.
-- [arclm](https://github.com/Shidori5417/arclm): New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).
 - [trafikci](https://github.com/Shidori5417/trafikci): New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.
+- [arclm](https://github.com/Shidori5417/arclm): New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).
 - [vuln-stack](https://github.com/Shidori5417/vuln-stack): Live on Vercel; the CLI and web app cover 11 ecosystems.
 - [VanityGozcu](https://github.com/Shidori5417/VanityGozcu): Fixed a Unix socket race and added SQLite event retention.
 - [arctop](https://github.com/Shidori5417/arctop) v0.1.0 is out
