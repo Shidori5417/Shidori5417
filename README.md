@@ -44,6 +44,7 @@
 ## More
 
 <!-- MORE:START -->
+- [WinOpt](https://github.com/Shidori5417/WinOpt): Windows ayarları, uygulama yönetimi ve ağ testleri için Türkçe WinUI 3 ve CLI aracı
 - [Bandwidth-Prioritizer](https://github.com/Shidori5417/Bandwidth-Prioritizer): network traffic shaper that throttles background apps while priority apps like Discord or Zoom run, in Rust · prototype
 - [digcord](https://github.com/Shidori5417/digcord): terminal Discord client with a ratatui TUI, in Rust (early stage) · on hold
 - [trafikci](https://github.com/Shidori5417/trafikci): per-process network monitor for Linux using eBPF (Aya) with a ratatui TUI; rate limiting is a work in progress · prototype
@@ -68,7 +69,7 @@
 - [arclm](https://github.com/Shidori5417/arclm): New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).
 - [vuln-stack](https://github.com/Shidori5417/vuln-stack): Live on Vercel; the CLI and web app cover 11 ecosystems.
 - [VanityGozcu](https://github.com/Shidori5417/VanityGozcu): Fixed a Unix socket race and added SQLite event retention.
-- [arctop](https://github.com/Shidori5417/arctop) v0.1.0 is out
+- [WinOpt](https://github.com/Shidori5417/WinOpt) v1.0.3 is out
 <!-- NOW:END -->
 
 ## Stack
