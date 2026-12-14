@@ -1,8 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T17:30:59Z",
+  "generatedAt": "2026-12-14T19:02:42Z",
   "owner": "Shidori5417",
   "now": [
+    {
+      "repo": "karakol",
+      "url": "https://github.com/Shidori5417/karakol",
+      "kind": "work",
+      "text": {
+        "en": "Homelab command center: one daemon that watches HTTP/domain/Minecraft/SSH servers, alerts via Discord/Telegram/ntfy and exports a static status page.",
+        "tr": "Homelab komuta merkezi: HTTP, domain, Minecraft ve SSH sunucularını izleyen, Discord/Telegram/ntfy ile bildiren ve statik durum sayfası üreten tek daemon."
+      }
+    },
+    {
+      "repo": "trafik-polisi",
+      "url": "https://github.com/Shidori5417/trafik-polisi",
+      "kind": "work",
+      "text": {
+        "en": "Per-process egress bandwidth limiter for Linux: cgroup v2 + eBPF EDT pacing + fq, with an auto-priority engine.",
+        "tr": "Linux için süreç bazlı egress bant genişliği sınırlayıcı: cgroup v2 + eBPF EDT + fq ve otomatik öncelik motoru."
+      }
+    },
     {
       "repo": "gozcu",
       "url": "https://github.com/Shidori5417/gozcu",
@@ -31,32 +49,14 @@
       }
     },
     {
-      "repo": "vuln-stack",
-      "url": "https://github.com/Shidori5417/vuln-stack",
-      "kind": "work",
-      "text": {
-        "en": "Live on Vercel; the CLI and web app cover 11 ecosystems.",
-        "tr": "Vercel'de yayında; CLI ve web uygulaması 11 ekosistemi kapsıyor."
-      }
-    },
-    {
-      "repo": "VanityGozcu",
-      "url": "https://github.com/Shidori5417/VanityGozcu",
-      "kind": "work",
-      "text": {
-        "en": "Fixed a Unix socket race and added SQLite event retention.",
-        "tr": "Unix socket yarışı düzeltildi, SQLite olay saklama süresi eklendi."
-      }
-    },
-    {
-      "repo": "WinOpt",
-      "url": "https://github.com/Shidori5417/WinOpt",
+      "repo": "sozyansi",
+      "url": "https://github.com/Shidori5417/sozyansi",
       "kind": "release",
-      "tag": "v1.0.3",
+      "tag": "v0.1.0",
       "date": "2026-12-13",
       "text": {
-        "en": "WinOpt v1.0.3 is out",
-        "tr": "WinOpt v1.0.3 yayınlandı"
+        "en": "sozyansi v0.1.0 is out",
+        "tr": "sozyansi v0.1.0 yayınlandı"
       }
     }
   ],
@@ -75,8 +75,8 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:42:23Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "pushedAt": "2026-12-14T01:23:21Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null
     },
@@ -94,8 +94,8 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-06T12:00:00Z",
-      "lastWorkAt": "2026-12-06T00:00:00Z",
+      "pushedAt": "2026-12-14T17:11:33Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 2,
       "latestRelease": {
         "tag": "v0.1.0",
@@ -117,9 +117,9 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:49:26Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T17:16:00Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": {
         "tag": "v1.0.0",
         "publishedAt": "2026-03-18T01:11:43Z",
@@ -137,9 +137,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:31:12Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T01:15:38Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "digcord": {
@@ -169,9 +169,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:31:22Z",
-      "lastWorkAt": "2026-12-09T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T01:22:37Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "dotfiles": {
@@ -198,9 +198,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:31:16Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T01:13:56Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "gozcu": {
@@ -217,8 +217,8 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:42:19Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "pushedAt": "2026-12-14T01:23:16Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null
     },
@@ -233,10 +233,67 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:31:30Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T17:12:24Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
+    },
+    "kackatman": {
+      "url": "https://github.com/Shidori5417/kackatman",
+      "description": "Browser-only GGUF analyzer and local LLM VRAM / layer-offload calculator (Rust + WASM + Next.js)",
+      "status": null,
+      "focus": null,
+      "note": null,
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-14T01:14:46Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-13T22:59:28Z",
+        "url": "https://github.com/Shidori5417/kackatman/releases/tag/v0.1.0"
+      }
+    },
+    "kadraj": {
+      "url": "https://github.com/Shidori5417/kadraj",
+      "description": "Zero-install, browser-based product demo video studio for Linux and Windows developers",
+      "status": null,
+      "focus": null,
+      "note": null,
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-14T17:26:07Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-13T22:59:35Z",
+        "url": "https://github.com/Shidori5417/kadraj/releases/tag/v0.1.0"
+      }
+    },
+    "karakol": {
+      "url": "https://github.com/Shidori5417/karakol",
+      "description": "Homelab command center: HTTP/domain/Minecraft/SSH monitoring, alerts and a static status page. Single TOML, Rust.",
+      "status": "prototype",
+      "focus": {
+        "en": "Homelab command center: one daemon that watches HTTP/domain/Minecraft/SSH servers, alerts via Discord/Telegram/ntfy and exports a static status page.",
+        "tr": "Homelab komuta merkezi: HTTP, domain, Minecraft ve SSH sunucularını izleyen, Discord/Telegram/ntfy ile bildiren ve statik durum sayfası üreten tek daemon."
+      },
+      "note": {
+        "en": "Merges gozcu + nobetci + mcstat + DomainSniper. MVP: sources, daemon, TUI, export-status.",
+        "tr": "gozcu + nobetci + mcstat + DomainSniper birleşimi. MVP: kaynaklar, daemon, TUI, export-status."
+      },
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-14T01:22:57Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-13T23:05:33Z",
+        "url": "https://github.com/Shidori5417/karakol/releases/tag/v0.1.0"
+      }
     },
     "mcstat": {
       "url": "https://github.com/Shidori5417/mcstat",
@@ -249,9 +306,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:31:19Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T01:22:32Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "micctl": {
@@ -265,9 +322,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:31:33Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T17:25:40Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "micforge": {
@@ -281,8 +338,8 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-11-28T11:11:32Z",
-      "lastWorkAt": null,
+      "pushedAt": "2026-12-14T01:13:51Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
@@ -301,13 +358,30 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:28:23Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T01:15:00Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-11-12T13:55:18Z",
         "url": "https://github.com/Shidori5417/nobetci/releases/tag/v0.1.0"
+      }
+    },
+    "paketlab": {
+      "url": "https://github.com/Shidori5417/paketlab",
+      "description": "Client-side PCAP/PCAPNG packet analyzer powered by Rust, WebAssembly, and Next.js",
+      "status": null,
+      "focus": null,
+      "note": null,
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-14T17:24:04Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-13T22:59:32Z",
+        "url": "https://github.com/Shidori5417/paketlab/releases/tag/v0.1.0"
       }
     },
     "pakiz": {
@@ -321,9 +395,9 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:31:26Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T17:25:46Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": null
     },
     "proxyforge": {
@@ -337,13 +411,53 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:31:37Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "pushedAt": "2026-12-14T01:08:59Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 2,
       "latestRelease": {
         "tag": "v0.3.0",
         "publishedAt": "2026-11-20T00:33:59Z",
         "url": "https://github.com/Shidori5417/proxyforge/releases/tag/v0.3.0"
+      }
+    },
+    "sozyansi": {
+      "url": "https://github.com/Shidori5417/sozyansi",
+      "description": "Local cloud-free live captioning and transcript CLI for Linux PipeWire audio (Intel Arc Vulkan / whisper.cpp)",
+      "status": null,
+      "focus": null,
+      "note": null,
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-14T01:23:44Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-13T23:06:41Z",
+        "url": "https://github.com/Shidori5417/sozyansi/releases/tag/v0.1.0"
+      }
+    },
+    "trafik-polisi": {
+      "url": "https://github.com/Shidori5417/trafik-polisi",
+      "description": "Per-process egress bandwidth limiter for Linux: cgroup v2 + eBPF EDT pacing + fq, with a priority engine and a TUI",
+      "status": "prototype",
+      "focus": {
+        "en": "Per-process egress bandwidth limiter for Linux: cgroup v2 + eBPF EDT pacing + fq, with an auto-priority engine.",
+        "tr": "Linux için süreç bazlı egress bant genişliği sınırlayıcı: cgroup v2 + eBPF EDT + fq ve otomatik öncelik motoru."
+      },
+      "note": {
+        "en": "Pure logic and netlink/qdisc layer tested; the eBPF program is compiled but not yet verified on a live kernel.",
+        "tr": "Saf mantık ve netlink/qdisc katmanı test edildi; eBPF programı derleniyor ama canlı çekirdekte henüz doğrulanmadı."
+      },
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-14T01:21:59Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-13T23:07:23Z",
+        "url": "https://github.com/Shidori5417/trafik-polisi/releases/tag/v0.1.0"
       }
     },
     "trafikci": {
@@ -360,8 +474,8 @@
       },
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T20:45:52Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
+      "pushedAt": "2026-12-14T17:11:27Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null
     },
@@ -376,8 +490,8 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T10:43:09Z",
-      "lastWorkAt": "2026-12-09T00:00:00Z",
+      "pushedAt": "2026-12-14T01:22:42Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 2,
       "latestRelease": null
     },
@@ -392,8 +506,8 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-12T17:35:07Z",
-      "lastWorkAt": "2026-12-09T00:00:00Z",
+      "pushedAt": "2026-12-14T17:25:51Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 3,
       "latestRelease": null
     },
@@ -408,8 +522,8 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-10T10:43:15Z",
-      "lastWorkAt": "2026-12-09T00:00:00Z",
+      "pushedAt": "2026-12-14T01:15:33Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 2,
       "latestRelease": {
         "tag": "v0.1.0",
@@ -425,8 +539,8 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-13T00:47:54Z",
-      "lastWorkAt": "2026-12-13T00:00:00Z",
+      "pushedAt": "2026-12-14T01:14:35Z",
+      "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 3,
       "latestRelease": {
         "tag": "v1.0.3",
