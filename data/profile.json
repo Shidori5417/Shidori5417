@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T22:58:07Z",
+  "generatedAt": "2026-12-18T09:29:49Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -49,14 +49,14 @@
       }
     },
     {
-      "repo": "sozyansi",
-      "url": "https://github.com/Shidori5417/sozyansi",
+      "repo": "WinOpt",
+      "url": "https://github.com/Shidori5417/WinOpt",
       "kind": "release",
-      "tag": "v0.1.0",
-      "date": "2026-12-13",
+      "tag": "v1.1.1",
+      "date": "2026-12-17",
       "text": {
-        "en": "sozyansi v0.1.0 is out",
-        "tr": "sozyansi v0.1.0 yayınlandı"
+        "en": "WinOpt v1.1.1 is out",
+        "tr": "WinOpt v1.1.1 yayınlandı"
       }
     }
   ],
@@ -508,7 +508,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T21:17:59Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 2,
       "latestRelease": null
     },
     "win-opt-suite": {
@@ -539,13 +539,13 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-14T22:07:23Z",
+      "pushedAt": "2026-12-17T22:31:43Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 3,
       "latestRelease": {
-        "tag": "v1.0.3",
-        "publishedAt": "2026-12-13T00:51:26Z",
-        "url": "https://github.com/Shidori5417/WinOpt/releases/tag/v1.0.3"
+        "tag": "v1.1.1",
+        "publishedAt": "2026-12-17T19:03:55Z",
+        "url": "https://github.com/Shidori5417/WinOpt/releases/tag/v1.1.1"
       }
     }
   },
