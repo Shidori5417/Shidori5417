@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:29:49Z",
+  "generatedAt": "2026-12-19T09:06:52Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -52,11 +52,11 @@
       "repo": "WinOpt",
       "url": "https://github.com/Shidori5417/WinOpt",
       "kind": "release",
-      "tag": "v1.1.1",
-      "date": "2026-12-17",
+      "tag": "v1.8.0",
+      "date": "2026-12-18",
       "text": {
-        "en": "WinOpt v1.1.1 is out",
-        "tr": "WinOpt v1.1.1 yayınlandı"
+        "en": "WinOpt v1.8.0 is out",
+        "tr": "WinOpt v1.8.0 yayınlandı"
       }
     }
   ],
@@ -495,6 +495,19 @@
       "activityScore": 2,
       "latestRelease": null
     },
+    "Veyra": {
+      "url": "https://github.com/Shidori5417/Veyra",
+      "description": "",
+      "status": null,
+      "focus": null,
+      "note": null,
+      "stars": 0,
+      "archived": false,
+      "pushedAt": "2026-12-18T21:28:34Z",
+      "lastWorkAt": "2026-12-18T00:00:00Z",
+      "activityScore": 3,
+      "latestRelease": null
+    },
     "vuln-stack": {
       "url": "https://github.com/Shidori5417/vuln-stack",
       "description": "Find known CVE/GHSA vulnerabilities in your exact dependency versions from lock files — CLI + web app (OSV.dev, 11 ecosystems)",
@@ -539,13 +552,13 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-17T22:31:43Z",
+      "pushedAt": "2026-12-18T22:47:04Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 3,
       "latestRelease": {
-        "tag": "v1.1.1",
-        "publishedAt": "2026-12-17T19:03:55Z",
-        "url": "https://github.com/Shidori5417/WinOpt/releases/tag/v1.1.1"
+        "tag": "v1.8.0",
+        "publishedAt": "2026-12-18T22:47:05Z",
+        "url": "https://github.com/Shidori5417/WinOpt/releases/tag/v1.8.0"
       }
     }
   },

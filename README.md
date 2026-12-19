@@ -44,6 +44,7 @@
 ## More
 
 <!-- MORE:START -->
+- [Veyra](https://github.com/Shidori5417/Veyra)
 - [WinOpt](https://github.com/Shidori5417/WinOpt): Windows ayarları, uygulama yönetimi ve ağ testleri için Türkçe WinUI 3 ve CLI aracı
 - [kadraj](https://github.com/Shidori5417/kadraj): zero-install, browser-based product demo video studio for Linux and Windows developers
 - [micctl](https://github.com/Shidori5417/micctl): PipeWire mic DSP and soundboard CLI/TUI, the predecessor of micforge · maintenance
@@ -75,7 +76,7 @@
 - [gozcu](https://github.com/Shidori5417/gozcu): New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.
 - [trafikci](https://github.com/Shidori5417/trafikci): New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.
 - [arclm](https://github.com/Shidori5417/arclm): New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).
-- [WinOpt](https://github.com/Shidori5417/WinOpt) v1.1.1 is out
+- [WinOpt](https://github.com/Shidori5417/WinOpt) v1.8.0 is out
 <!-- NOW:END -->
 
 ## Stack
