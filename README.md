@@ -76,7 +76,7 @@
 - [gozcu](https://github.com/Shidori5417/gozcu): New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.
 - [trafikci](https://github.com/Shidori5417/trafikci): New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.
 - [arclm](https://github.com/Shidori5417/arclm): New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).
-- [WinOpt](https://github.com/Shidori5417/WinOpt) v1.8.0 is out
+- [WinOpt](https://github.com/Shidori5417/WinOpt) v1.9.0 is out
 <!-- NOW:END -->
 
 ## Stack
