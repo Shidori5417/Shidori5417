@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T09:17:15Z",
+  "generatedAt": "2026-12-21T10:27:30Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -22,41 +22,41 @@
       }
     },
     {
-      "repo": "gozcu",
-      "url": "https://github.com/Shidori5417/gozcu",
+      "repo": "win-opt-suite",
+      "url": "https://github.com/Shidori5417/win-opt-suite",
       "kind": "work",
       "text": {
-        "en": "New: one daemon that watches domains, Minecraft servers, HTTP endpoints and Discord vanity URLs and alerts via Discord/Telegram/ntfy.",
-        "tr": "Yeni: alan adı, Minecraft sunucusu, HTTP ve Discord vanity kaynaklarını izleyip Discord/Telegram/ntfy ile bildiren tek daemon."
+        "en": "v0.1.0 is out: native Windows 11 optimisation with atomic rollback (Rust + Tauri v2).",
+        "tr": "v0.1.0 yayında: atomik geri alma destekli native Windows 11 optimizasyonu (Rust + Tauri v2)."
       }
     },
     {
-      "repo": "trafikci",
-      "url": "https://github.com/Shidori5417/trafikci",
+      "repo": "pakiz",
+      "url": "https://github.com/Shidori5417/pakiz",
       "kind": "work",
       "text": {
-        "en": "New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.",
-        "tr": "Yeni: eBPF (Aya) tabanlı süreç bazlı ağ izleyici ve TUI; hız sınırlama henüz iskelet."
+        "en": "Memory budget for stream reassembly and a refreshed TUI (themes, command palette).",
+        "tr": "Akış birleştirme için bellek bütçesi ve yenilenen TUI (temalar, komut paleti)."
       }
     },
     {
-      "repo": "arclm",
-      "url": "https://github.com/Shidori5417/arclm",
+      "repo": "micctl",
+      "url": "https://github.com/Shidori5417/micctl",
       "kind": "work",
       "text": {
-        "en": "New and early: llama.cpp manager TUI for Intel Arc (GGUF parser, VRAM offload estimates, Hugging Face downloader).",
-        "tr": "Yeni ve erken sürüm: Intel Arc için llama.cpp yöneticisi TUI (GGUF ayrıştırıcı, VRAM offload tahmini, Hugging Face indirici)."
+        "en": "Superseded by micforge; maintenance only.",
+        "tr": "Yerini micforge aldı; yalnızca bakım."
       }
     },
     {
       "repo": "WinOpt",
       "url": "https://github.com/Shidori5417/WinOpt",
       "kind": "release",
-      "tag": "v1.9.0",
-      "date": "2026-12-19",
+      "tag": "v2.0.1",
+      "date": "2026-12-20",
       "text": {
-        "en": "WinOpt v1.9.0 is out",
-        "tr": "WinOpt v1.9.0 yayınlandı"
+        "en": "WinOpt v2.0.1 is out",
+        "tr": "WinOpt v2.0.1 yayınlandı"
       }
     }
   ],
@@ -77,7 +77,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:23:21Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 2,
       "latestRelease": null
     },
     "arctop": {
@@ -96,7 +96,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T17:11:33Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-06T11:29:05Z",
@@ -184,7 +184,7 @@
       "archived": false,
       "pushedAt": "2026-12-10T20:31:59Z",
       "lastWorkAt": "2026-12-09T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": null
     },
     "ExifGhost": {
@@ -219,7 +219,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:23:16Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 2,
       "latestRelease": null
     },
     "helios-agent": {
@@ -476,7 +476,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T17:11:27Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 2,
       "latestRelease": null
     },
     "VanityGozcu": {
@@ -552,13 +552,13 @@
       "note": null,
       "stars": 0,
       "archived": false,
-      "pushedAt": "2026-12-19T20:31:29Z",
+      "pushedAt": "2026-12-20T20:43:49Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
       "activityScore": 3,
       "latestRelease": {
-        "tag": "v1.9.0",
-        "publishedAt": "2026-12-19T20:31:30Z",
-        "url": "https://github.com/Shidori5417/WinOpt/releases/tag/v1.9.0"
+        "tag": "v2.0.1",
+        "publishedAt": "2026-12-20T20:43:49Z",
+        "url": "https://github.com/Shidori5417/WinOpt/releases/tag/v2.0.1"
       }
     }
   },
