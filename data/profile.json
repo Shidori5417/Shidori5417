@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T10:27:30Z",
+  "generatedAt": "2026-12-24T10:14:33Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -22,15 +22,6 @@
       }
     },
     {
-      "repo": "win-opt-suite",
-      "url": "https://github.com/Shidori5417/win-opt-suite",
-      "kind": "work",
-      "text": {
-        "en": "v0.1.0 is out: native Windows 11 optimisation with atomic rollback (Rust + Tauri v2).",
-        "tr": "v0.1.0 yayında: atomik geri alma destekli native Windows 11 optimizasyonu (Rust + Tauri v2)."
-      }
-    },
-    {
       "repo": "pakiz",
       "url": "https://github.com/Shidori5417/pakiz",
       "kind": "work",
@@ -46,6 +37,15 @@
       "text": {
         "en": "Superseded by micforge; maintenance only.",
         "tr": "Yerini micforge aldı; yalnızca bakım."
+      }
+    },
+    {
+      "repo": "trafikci",
+      "url": "https://github.com/Shidori5417/trafikci",
+      "kind": "work",
+      "text": {
+        "en": "New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.",
+        "tr": "Yeni: eBPF (Aya) tabanlı süreç bazlı ağ izleyici ve TUI; hız sınırlama henüz iskelet."
       }
     },
     {
@@ -171,7 +171,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:22:37Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": null
     },
     "dotfiles": {
@@ -183,8 +183,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-10T20:31:59Z",
-      "lastWorkAt": "2026-12-09T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "ExifGhost": {
@@ -492,7 +492,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:22:42Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": null
     },
     "Veyra": {
@@ -521,7 +521,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T21:17:59Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": null
     },
     "win-opt-suite": {
@@ -537,7 +537,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:15:33Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-11-25T17:23:00Z",
