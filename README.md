@@ -73,10 +73,10 @@
 <!-- NOW:START -->
 - [karakol](https://github.com/Shidori5417/karakol): Homelab command center: one daemon that watches HTTP/domain/Minecraft/SSH servers, alerts via Discord/Telegram/ntfy and exports a static status page.
 - [trafik-polisi](https://github.com/Shidori5417/trafik-polisi): Per-process egress bandwidth limiter for Linux: cgroup v2 + eBPF EDT pacing + fq, with an auto-priority engine.
-- [pakiz](https://github.com/Shidori5417/pakiz): Memory budget for stream reassembly and a refreshed TUI (themes, command palette).
-- [micctl](https://github.com/Shidori5417/micctl): Superseded by micforge; maintenance only.
-- [trafikci](https://github.com/Shidori5417/trafikci): New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.
 - [WinOpt](https://github.com/Shidori5417/WinOpt) v2.0.1 is out
+- [sozyansi](https://github.com/Shidori5417/sozyansi) v0.1.0 is out
+- [kadraj](https://github.com/Shidori5417/kadraj) v0.1.0 is out
+- [paketlab](https://github.com/Shidori5417/paketlab) v0.1.0 is out
 <!-- NOW:END -->
 
 ## Stack

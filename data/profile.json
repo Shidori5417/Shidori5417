@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:14:33Z",
+  "generatedAt": "2026-12-25T10:24:04Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -22,33 +22,6 @@
       }
     },
     {
-      "repo": "pakiz",
-      "url": "https://github.com/Shidori5417/pakiz",
-      "kind": "work",
-      "text": {
-        "en": "Memory budget for stream reassembly and a refreshed TUI (themes, command palette).",
-        "tr": "Akış birleştirme için bellek bütçesi ve yenilenen TUI (temalar, komut paleti)."
-      }
-    },
-    {
-      "repo": "micctl",
-      "url": "https://github.com/Shidori5417/micctl",
-      "kind": "work",
-      "text": {
-        "en": "Superseded by micforge; maintenance only.",
-        "tr": "Yerini micforge aldı; yalnızca bakım."
-      }
-    },
-    {
-      "repo": "trafikci",
-      "url": "https://github.com/Shidori5417/trafikci",
-      "kind": "work",
-      "text": {
-        "en": "New: per-process network monitor on eBPF (Aya) with a TUI; rate limiting is still a skeleton.",
-        "tr": "Yeni: eBPF (Aya) tabanlı süreç bazlı ağ izleyici ve TUI; hız sınırlama henüz iskelet."
-      }
-    },
-    {
       "repo": "WinOpt",
       "url": "https://github.com/Shidori5417/WinOpt",
       "kind": "release",
@@ -57,6 +30,39 @@
       "text": {
         "en": "WinOpt v2.0.1 is out",
         "tr": "WinOpt v2.0.1 yayınlandı"
+      }
+    },
+    {
+      "repo": "sozyansi",
+      "url": "https://github.com/Shidori5417/sozyansi",
+      "kind": "release",
+      "tag": "v0.1.0",
+      "date": "2026-12-13",
+      "text": {
+        "en": "sozyansi v0.1.0 is out",
+        "tr": "sozyansi v0.1.0 yayınlandı"
+      }
+    },
+    {
+      "repo": "kadraj",
+      "url": "https://github.com/Shidori5417/kadraj",
+      "kind": "release",
+      "tag": "v0.1.0",
+      "date": "2026-12-13",
+      "text": {
+        "en": "kadraj v0.1.0 is out",
+        "tr": "kadraj v0.1.0 yayınlandı"
+      }
+    },
+    {
+      "repo": "paketlab",
+      "url": "https://github.com/Shidori5417/paketlab",
+      "kind": "release",
+      "tag": "v0.1.0",
+      "date": "2026-12-13",
+      "text": {
+        "en": "paketlab v0.1.0 is out",
+        "tr": "paketlab v0.1.0 yayınlandı"
       }
     }
   ],
@@ -77,7 +83,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:23:21Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": null
     },
     "arctop": {
@@ -119,7 +125,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T17:16:00Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v1.0.0",
         "publishedAt": "2026-03-18T01:11:43Z",
@@ -139,7 +145,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:15:38Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": null
     },
     "digcord": {
@@ -154,8 +160,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-10T20:46:11Z",
-      "lastWorkAt": "2026-12-10T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "DomainSniper": {
@@ -200,7 +206,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:13:56Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": null
     },
     "gozcu": {
@@ -219,7 +225,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:23:16Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": null
     },
     "helios-agent": {
@@ -235,7 +241,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T17:12:24Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": null
     },
     "kackatman": {
@@ -308,7 +314,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:22:32Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": null
     },
     "micctl": {
@@ -324,7 +330,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T17:25:40Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": null
     },
     "micforge": {
@@ -360,7 +366,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:15:00Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-11-12T13:55:18Z",
@@ -397,7 +403,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T17:25:46Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": null
     },
     "proxyforge": {
@@ -413,7 +419,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T01:08:59Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.3.0",
         "publishedAt": "2026-11-20T00:33:59Z",
@@ -476,7 +482,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T17:11:27Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 2,
+      "activityScore": 1,
       "latestRelease": null
     },
     "VanityGozcu": {
