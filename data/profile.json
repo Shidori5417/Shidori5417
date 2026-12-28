@@ -1,26 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T10:11:16Z",
+  "generatedAt": "2026-12-28T11:18:56Z",
   "owner": "Shidori5417",
   "now": [
-    {
-      "repo": "karakol",
-      "url": "https://github.com/Shidori5417/karakol",
-      "kind": "work",
-      "text": {
-        "en": "Homelab command center: one daemon that watches HTTP/domain/Minecraft/SSH servers, alerts via Discord/Telegram/ntfy and exports a static status page.",
-        "tr": "Homelab komuta merkezi: HTTP, domain, Minecraft ve SSH sunucularını izleyen, Discord/Telegram/ntfy ile bildiren ve statik durum sayfası üreten tek daemon."
-      }
-    },
-    {
-      "repo": "trafik-polisi",
-      "url": "https://github.com/Shidori5417/trafik-polisi",
-      "kind": "work",
-      "text": {
-        "en": "Per-process egress bandwidth limiter for Linux: cgroup v2 + eBPF EDT pacing + fq, with an auto-priority engine.",
-        "tr": "Linux için süreç bazlı egress bant genişliği sınırlayıcı: cgroup v2 + eBPF EDT + fq ve otomatik öncelik motoru."
-      }
-    },
     {
       "repo": "WinOpt",
       "url": "https://github.com/Shidori5417/WinOpt",
@@ -30,39 +12,6 @@
       "text": {
         "en": "WinOpt v2.0.1 is out",
         "tr": "WinOpt v2.0.1 yayınlandı"
-      }
-    },
-    {
-      "repo": "sozyansi",
-      "url": "https://github.com/Shidori5417/sozyansi",
-      "kind": "release",
-      "tag": "v0.1.0",
-      "date": "2026-12-13",
-      "text": {
-        "en": "sozyansi v0.1.0 is out",
-        "tr": "sozyansi v0.1.0 yayınlandı"
-      }
-    },
-    {
-      "repo": "kadraj",
-      "url": "https://github.com/Shidori5417/kadraj",
-      "kind": "release",
-      "tag": "v0.1.0",
-      "date": "2026-12-13",
-      "text": {
-        "en": "kadraj v0.1.0 is out",
-        "tr": "kadraj v0.1.0 yayınlandı"
-      }
-    },
-    {
-      "repo": "paketlab",
-      "url": "https://github.com/Shidori5417/paketlab",
-      "kind": "release",
-      "tag": "v0.1.0",
-      "date": "2026-12-13",
-      "text": {
-        "en": "paketlab v0.1.0 is out",
-        "tr": "paketlab v0.1.0 yayınlandı"
       }
     }
   ],
@@ -82,8 +31,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:23:21Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "arctop": {
@@ -144,8 +93,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:15:38Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "digcord": {
@@ -176,7 +125,7 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:22:37Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": null
     },
@@ -205,8 +154,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:13:56Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "gozcu": {
@@ -224,8 +173,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:23:16Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "helios-agent": {
@@ -253,8 +202,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:14:46Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-13T22:59:28Z",
@@ -271,7 +220,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T17:26:07Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 1,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-13T22:59:35Z",
@@ -293,8 +242,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:22:57Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-13T23:05:33Z",
@@ -313,7 +262,7 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:22:32Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": null
     },
@@ -345,7 +294,7 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:13:51Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
@@ -365,7 +314,7 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:15:00Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
@@ -383,7 +332,7 @@
       "archived": false,
       "pushedAt": "2026-12-14T17:24:04Z",
       "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "activityScore": 1,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-13T22:59:32Z",
@@ -418,7 +367,7 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:08:59Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": {
         "tag": "v0.3.0",
@@ -435,8 +384,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:23:44Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-13T23:06:41Z",
@@ -458,8 +407,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:21:59Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 3,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-13T23:07:23Z",
@@ -497,7 +446,7 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:22:42Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": null
     },
@@ -542,8 +491,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T01:15:33Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-11-25T17:23:00Z",
@@ -559,8 +508,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-20T20:43:49Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v2.0.1",
         "publishedAt": "2026-12-20T20:43:49Z",
