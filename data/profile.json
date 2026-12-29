@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T11:18:56Z",
+  "generatedAt": "2026-12-29T10:52:26Z",
   "owner": "Shidori5417",
   "now": [
     {
@@ -50,7 +50,7 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T17:11:33Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
@@ -73,7 +73,7 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T17:16:00Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": {
         "tag": "v1.0.0",
@@ -189,8 +189,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T17:12:24Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "kackatman": {
@@ -219,8 +219,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T17:26:07Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-13T22:59:35Z",
@@ -278,8 +278,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T17:25:40Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "micforge": {
@@ -331,8 +331,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T17:24:04Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": {
         "tag": "v0.1.0",
         "publishedAt": "2026-12-13T22:59:32Z",
@@ -351,8 +351,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T17:25:46Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "proxyforge": {
@@ -430,8 +430,8 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T17:11:27Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
-      "activityScore": 1,
+      "lastWorkAt": null,
+      "activityScore": 0,
       "latestRelease": null
     },
     "VanityGozcu": {
@@ -475,7 +475,7 @@
       "stars": 0,
       "archived": false,
       "pushedAt": "2026-12-14T21:17:59Z",
-      "lastWorkAt": "2026-12-14T00:00:00Z",
+      "lastWorkAt": null,
       "activityScore": 0,
       "latestRelease": null
     },

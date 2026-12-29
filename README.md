@@ -45,6 +45,7 @@
 
 <!-- MORE:START -->
 - [Veyra](https://github.com/Shidori5417/Veyra)
+- [WinOpt](https://github.com/Shidori5417/WinOpt): Windows ayarları, uygulama yönetimi ve ağ testleri için Türkçe WinUI 3 ve CLI aracı
 - [kadraj](https://github.com/Shidori5417/kadraj): zero-install, browser-based product demo video studio for Linux and Windows developers
 - [micctl](https://github.com/Shidori5417/micctl): PipeWire mic DSP and soundboard CLI/TUI, the predecessor of micforge · maintenance
 - [paketlab](https://github.com/Shidori5417/paketlab): client-side PCAP/PCAPNG packet analyzer powered by Rust, WebAssembly, and Next.js
@@ -52,7 +53,6 @@
 - [helios-agent](https://github.com/Shidori5417/helios-agent): provider-neutral terminal coding agent in Rust (permission-checked tools, ratatui TUI, MCP/LSP)
 - [arctop](https://github.com/Shidori5417/arctop): live terminal monitor for Intel Arc GPUs (frequency, power, engine load, per-process GPU/VRAM), no root needed, in Rust
 - [trafikci](https://github.com/Shidori5417/trafikci): per-process network monitor for Linux using eBPF (Aya) with a ratatui TUI; rate limiting is a work in progress · prototype
-- [WinOpt](https://github.com/Shidori5417/WinOpt): Windows ayarları, uygulama yönetimi ve ağ testleri için Türkçe WinUI 3 ve CLI aracı
 - [sozyansi](https://github.com/Shidori5417/sozyansi): local cloud-free live captioning and transcript CLI for Linux PipeWire audio (Intel Arc Vulkan / whisper.cpp)
 - [arclm](https://github.com/Shidori5417/arclm): llama.cpp manager TUI for Intel Arc GPUs: GGUF parser, VRAM offload estimates, Hugging Face downloader, llama-server/llama-bench · prototype
 - [gozcu](https://github.com/Shidori5417/gozcu): unified watcher daemon for domains, Minecraft servers, HTTP endpoints and Discord vanity URLs with Discord/Telegram/ntfy alerts
