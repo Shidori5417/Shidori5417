@@ -44,8 +44,8 @@
 ## More
 
 <!-- MORE:START -->
-- [Veyra](https://github.com/Shidori5417/Veyra)
 - [WinOpt](https://github.com/Shidori5417/WinOpt): Windows ayarları, uygulama yönetimi ve ağ testleri için Türkçe WinUI 3 ve CLI aracı
+- [Veyra](https://github.com/Shidori5417/Veyra)
 - [kadraj](https://github.com/Shidori5417/kadraj): zero-install, browser-based product demo video studio for Linux and Windows developers
 - [micctl](https://github.com/Shidori5417/micctl): PipeWire mic DSP and soundboard CLI/TUI, the predecessor of micforge · maintenance
 - [paketlab](https://github.com/Shidori5417/paketlab): client-side PCAP/PCAPNG packet analyzer powered by Rust, WebAssembly, and Next.js
